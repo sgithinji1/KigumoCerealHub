@@ -1,0 +1,10 @@
+{"title": "KigumoCerealHub",
+  "description": "KigumoCerealHub is a modern ecommerce platform offering a wide selection of cereals, providing users with a seamless shopping experience and responsive design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
